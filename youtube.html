@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>youtube-clone</title>
+        <style>
+            .thumbnail{
+              width:300px;  
+              
+              display:block;
+            }
+            .search{
+                font-size:20px;
+                margin-left: 12px;
+                margin-right:2px;
+                margin-top: 1px;
+                margin-bottom:1px;
+                width:271px;
+                height:40px;
+                display:block;
+            }
+
+            .vedio-title{
+                color:black;
+                margin-top:0;
+                font-size:14px;
+                font-weight:bold;
+                line-height:20px;
+                font-family: Arial;
+            }
+            
+            .video-preview{
+                width:300px;
+                display:inline-block;
+                margin-right:15px;
+                vertical-align:top;
+            }
+
+            .channel{
+                display:inline-block;
+                width:50px;
+                vertical-align:top;
+            }
+            .vedio-info{
+                display:inline-block;
+                width:200px;
+            }
+            .profile-picture{
+                width:100%
+            }
+        </style>
+    </head>
+    <body>
+        
+        <input class=search type="text" placeholder="Search">
+        
+        <div class="video-preview">
+            <div>
+                 <img class=thumbnail src="thumbnail\thumbnail-1.webp">
+            </div>
+
+            <div>
+                <div class="channel">
+                    <img class="profile-picture" src="channel\channel-1.jpeg">
+                </div>
+                <div class="vedio-info">
+                     <p class=vedio-title>
+                        Talking Tech and AI with Google CEO Sundar Pichai!
+                    </p>
+
+                    <p class=vedio-author>
+                        Marques Brownlee
+                    </p>
+
+                    <p class="vedio-stats">
+                        3.4M views · 6 months ago
+                    </p>
+                </div>
+           
+            </div>
+        </div>
+
+
+
+        <div class="video-preview">
+            <img class=thumbnail src="thumbnail\thumbnail-2.webp">
+        <p class=vedio-title>
+            Try Not To Laugh Challenge #9
+        </p>
+
+        <p class=vedio-author>
+            Markiplier
+        </p>
+
+        <p class="vedio-stats">
+            19M views · 4 years ago
+        </p>
+        </div>
+        
+    </body>
+</html>
